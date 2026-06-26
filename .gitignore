@@ -1,0 +1,13 @@
+.env
+*.env
+secrets/
+**/secrets/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+*.log
+*.err
+.pytest_cache/
+.venv/
+venv/

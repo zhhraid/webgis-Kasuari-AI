@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+secrets/
+*.png
+*.tif
+*.geojson
+*.onnx
+static/*
+!static/.gitkeep
+data/*
+!data/.gitkeep
+.pytest_cache/
